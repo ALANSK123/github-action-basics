@@ -16,5 +16,5 @@ jobs:
       - name: Check current directory
         run: pwd
 
-      -name: print data
+      - name: print data
         run: date
