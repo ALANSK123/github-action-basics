@@ -1,6 +1,6 @@
 import {test} from "node:test";
 import assert from "node:assert";
-import { add, subtract } from "../src/math";
+import { add, subtract } from "../src/math.js";
 
 test("addition should work", () => {
     assert.strictEqual(add(5,3), 8);
