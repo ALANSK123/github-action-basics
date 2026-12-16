@@ -1,17 +1,28 @@
-test:
-  runs-on: ubuntu-latest
+name: Node.js CI Pipeline
 
-  steps:
-    - name: Checkout repository
-      uses: actions/checkout@v4
+on: 
+  push: 
+    branches: [main]
+  
+  pull_request:
+    branches: [main]
 
-    - name: Setup Node.js 
-      uses: actions/setup-node@v4 
-      with:
-        node-version: latest
+jobs:
 
-    - name: Install dependencies
-      run: npm ci 
+  test:
+    runs-on: ubuntu-latest
 
-    - name: Run tests
-      run: npm test
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 
+        uses: actions/setup-node@v4 
+        with:
+          node-version: latest
+
+      - name: Install dependencies
+        run: npm ci 
+
+      - name: Run tests
+        run: npm test
