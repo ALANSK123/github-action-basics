@@ -18,3 +18,11 @@ jobs:
 
       - name: print data
         run: date
+
+      - name: Print repository name and branch
+        run: |
+            echo "Repository: $GITHUB_REPOSITORY"
+            echo "Full URL: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY"
+            echo "Branch: $GITHUB_REF_NAME"
+
+        
