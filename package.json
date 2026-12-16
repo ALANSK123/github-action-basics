@@ -1,0 +1,9 @@
+{
+    "name": "github-actions-practice",
+    "version": "1.0.0",
+    "description": "Learning GitHub Actions through practical projects",
+    "type": "module",
+    "scripts": {
+        "test": "node --test"
+    }
+}
